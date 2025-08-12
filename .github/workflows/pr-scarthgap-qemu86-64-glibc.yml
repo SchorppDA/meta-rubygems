@@ -35,7 +35,7 @@ jobs:
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@latest
         with:
           repo: git://git.yoctoproject.org/poky.git
-          ref: 792d18b4cb2451b00280641403e6eaf37bd6e53f
+          ref: 6f7e929ea6ea557f107c8ccffea69a7d73439591
           branch: none
           add-layer: "0"
       - name: checkout (meta-rubygems)
