@@ -53,7 +53,7 @@ jobs:
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@latest
         with:
           repo: git://git.yoctoproject.org/poky.git
-          ref: 792d18b4cb2451b00280641403e6eaf37bd6e53f
+          ref: b68050f511efa8c4f3b24d05c8168d1ad23e9a2e
           branch: none
           add-layer: "0"
       - name: checkout (meta-rubygems)
@@ -67,7 +67,7 @@ jobs:
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@latest
         with:
           repo: git://git.openembedded.org/meta-openembedded
-          ref: e8fd97d86af86cdcc5a6eb3f301cbaf6a2084943
+          ref: 06f846a325fde423bb0a6d49d771d8c1e144d7eb
           branch: none
           add-layer: "0"
       - name: activate (caches)
